@@ -4,8 +4,9 @@
 * [3D-printed case parts](https://github.com/ms2gg/case), or suitable filament if printing yourself (PETG is recommended)
 * 50-way, 0.1" pitch edge connector with mounting lugs (see below)
 * Approx 15cm length of 40-way, 1.27mm pitch ribbon cable (an old IDE/ATA cable works fine)
-* 4x pan head, self tapping screws approx 8mm x 3mm for the case
+* 4x pan head, self tapping screws approx. 8mm x 3mm for the case
 * 2x M3 screws with suitable nuts and (optionally) washers for mounting the edge connector
+* M4 x 10mm knurled thumb screw, threaded portion approx. 6mm
 
 ## Edge Connectors
 
