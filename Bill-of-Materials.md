@@ -28,4 +28,5 @@ Whichever edge connector you use, it must of course be securely mounted to the c
 * Scalpel/Xacto knife or similar
 * Medium-sized cross-head screwdriver for case screws
 * Medium-sized slotted screwdriver for edge connector mounting screws
+* M4 thread tap (not completely essential but makes fitting the thumb screw easier)
 * Model paint and paint brush, if painting the inset logo
