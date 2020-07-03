@@ -24,6 +24,10 @@ To make the cable flexible side-to-side, use a scalpel/Xacto knife to split the 
 
 ![Cable separation](https://github.com/ms2gg/doc/raw/master/images/03_cable_separation.jpg)
 
-Ribbon cables are usually just crimped into IDC connectors but because we're not using all the positions it can be easier to push them on manually. Used a small, blunt edged implement like a flat screwdriver to push the wires into the teeth as shown. Note that the Master System connector does not follow the same numbering system as most edge connectors! When looking into the slot of the connector, Master System pin 1 is on the *top* right whilst on most edge connectors pin 1 is *bottom* right. This is why the pin numbers marked on the PCB are in what looks like a strange order - to allow simple connection to the IDC connector.
+Ribbon cables are usually just crimped into IDC connectors but because we're not using all the positions it can be easier to push them on manually. Used a small, blunt edged implement like a flat screwdriver to push the wires into the teeth as shown. You may still need to crimp the connector up in a vice to get the rear shell on.
+
+![Edge connector pinout](https://github.com/ms2gg/doc/raw/master/images/edge_pinout.png)
+
+Note that the Master System connector does not follow the same numbering system as most edge connectors! When looking into the slot of the connector, Master System pin 1 is on the *top* right whilst on most edge connectors pin 1 is *bottom* right. On the rear of the IDC connector (where the wires are connected) the order is reversed left-to-right. This is why the pin numbers marked on the PCB are in what looks like a strange order - to allow simple connection to the IDC connector.
 
 ![Edge connector wiring](https://github.com/ms2gg/doc/raw/master/images/04_edge_wiring.jpg)
