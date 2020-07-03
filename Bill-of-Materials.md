@@ -9,7 +9,7 @@
 
 ## Edge Connectors
 
-The original *MS2GG* design uses a Fujistu FCN-767J050-AU/2 edge connector, which is no longer in production although old stock can be found. Such IDC-style connectors are recommended as they don't require soldering but may prove harder to find. Next best are those with solder tabs, preferably with holes though which the ribbon cable wires can be inserted. Regular PCB-mount edge connector will of course also work but will require more fiddly soldering.
+The original *MS2GG* design uses a Fujistu FCN-767J050-AU/2 edge connector, which is no longer in production although old stock can be found. Such IDC-style connectors are recommended as they don't require soldering but may prove harder to find. Next best are those with solder tabs, preferably with holes though which the ribbon cable wires can be inserted. Regular PCB-mount edge connectors will of course also work but will require more fiddly soldering.
 
 Whichever edge connector you use, it must of course be securely mounted to the case. STL files are available to 3D-print mounts for the Fujitsu IDC connector and a generic solder tab variant. Mounts for other types of connector can be made by adapting these reference designs.
 
