@@ -16,7 +16,7 @@ As there is limited space for this ribbon cable, the wires must be spread out ev
 
 ![Cable marking](https://github.com/ms2gg/doc/raw/master/images/01_cable_marking.jpg)
 
-Now split off the last three individual wires right down to the second mark, then do the same for the following 5 but keep them together as a group.
+Now split off the last three individual wires (opposite the red stripe) right down to the second mark, then do the same for the following 5 but keep them together as a group.
 
 ![Cable grouping](https://github.com/ms2gg/doc/raw/master/images/02_cable_grouping.jpg)
 
