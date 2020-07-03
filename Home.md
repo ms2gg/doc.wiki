@@ -4,5 +4,5 @@ The *MS2GG* is a free, open source converter to allow Master System games to be 
 
 * [Bill of Materials](https://github.com/ms2gg/doc/wiki/Bill-of-Materials)
 * [PCB Manufacture](https://github.com/ms2gg/doc/wiki/PCB-Manufacture)
-* 3D Printing the Case
-* Assembly Instructions
+* [3D Printing the Case](https://github.com/ms2gg/doc/wiki/3D-Printing-the-Case)
+* [Assembly Instructions](https://github.com/ms2gg/doc/wiki/Assembly-Instructions)
