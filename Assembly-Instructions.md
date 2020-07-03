@@ -28,6 +28,6 @@ Ribbon cables are usually just crimped into IDC connectors but because we're not
 
 ![Edge connector pinout](https://github.com/ms2gg/doc/raw/master/images/edge_pinout.png)
 
-Note that the Master System connector does not follow the same numbering system as most edge connectors! When looking into the slot of the connector, Master System pin 1 is on the *top* right whilst on most edge connectors pin 1 is *bottom* right. On the rear of the IDC connector (where the wires are connected) the order is reversed left-to-right. This is why the pin numbers marked on the PCB are in what looks like a strange order - to allow simple connection to the IDC connector.
+Note that the Master System connector does not follow the same numbering system as most edge connectors! When looking into the slot of the connector, Master System pin 1 is on the *top* right whilst on most edge connectors pin 1 is *bottom* right. On the rear of the IDC connector (where the wires are connected) the order is reversed left-to-right. This is why the pin numbers marked on the PCB are in what may look like a strange order - to allow simple connection to the IDC connector.
 
 ![Edge connector wiring](https://github.com/ms2gg/doc/raw/master/images/04_edge_wiring.jpg)
