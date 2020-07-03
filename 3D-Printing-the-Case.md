@@ -12,4 +12,4 @@ The case is designed with an FDM printer and 0.2mm layer height in mind. Most di
 
 # Orientation and Support
 
-All parts are designed to be printed with their largest flat surface down and should therefore not require supports.
+All parts are designed to be printed with their largest flat surface down. The maximum overhang is 45 degrees and should therefore not require supports.
