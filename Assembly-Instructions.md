@@ -69,9 +69,13 @@ For the following steps it will be easier to disassemble the case for better acc
 
 Trim the cable to this line, then mark another line about 6mm (1/4") from the trimmed edge. Now we need to strip all the wires at this end of the ribbon cable up to this line. This can be a bit fiddly, but one of the following options may work for you. It's a good idea to practise on the scrap piece you just cut off first! Mistakes here may mean having to make a new cable and re-fit the edge connector.
 
-## Option 1: Scoring
+## Option 1: Splitting
 
-Using an Xacto knife, **very lightly** score along the line a few times and fold back the cable. The conductors should just be visible between the insulation. Do this on both sides.
+The safest option is simply to separate the individual wires, allowing space for each to be stripped separately. This is however not the neatest option and handling the separate, relatively long wires can make it tricky to solder them to the PCB later.
+
+## Option 2: Scoring
+
+This gives the neatest result but also carries the highest risk of failure. Using an Xacto knife, **very lightly** score along the line a few times and fold back the cable. The conductors should just be visible between the insulation. Do this on both sides.
 
 ![Cable scoring](https://github.com/ms2gg/doc/raw/master/images/14_cable_scoring.jpg)
 
@@ -79,15 +83,18 @@ Now gently tease off the insulation. It's OK to lose the odd strand of wire but 
 
 ![Cable stripping](https://github.com/ms2gg/doc/raw/master/images/15_cable_stripping.jpg)
 
-## Option 2: Melting
+## Option 3: Melting
 
-I would not usually recommend stripping wires like this but it is a gentler on the conductors than the scoring method. Run the tip of your soldering iron down the lines on both sides, then pull off the insulation.
+This option is not as neat as scoring but does keep the individual wires together. I would not usually recommend stripping wires like this but it is a gentler on the conductors than the scoring method. Run the tip of your soldering iron down the lines on both sides. Be sure to clean the tip well when done.
 
 ![Cable melting](https://github.com/ms2gg/doc/raw/master/images/16_cable_melting.jpg)
 
-It helps to split the insulation into chunks of just a few wires at a time.
+Now pull off the insulation. It helps to split the insulation into chunks of just a few wires at a time.
 
 ![Cable stripping](https://github.com/ms2gg/doc/raw/master/images/17_cable_stripping.jpg)
+
+
+## Soldering the Ribbon Cable
 
 However you got to this stage, you'll want to tin those wires to keep the strands together. By bending the ribbon cable along its length, you can isolate each conductor, making room to twist the strands together.
 
