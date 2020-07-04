@@ -32,7 +32,7 @@ Note that the Master System connector does not follow the same numbering system 
 
 ![Edge connector wiring](https://github.com/ms2gg/doc/raw/master/images/04_edge_wiring.jpg)
 
-Clip the back onto the IDC connector. As strain relief isn't really required, not using this makes for a shorter cable. The edge connector can now be fitted to its mount using the M3 screws, nuts and washers as necessary. Fold over the ribbon cable so it aligns with the centre line of the edge connector.
+The edge connector can now be fitted to its mount using the M3 screws, nuts and washers as necessary. Fold over the ribbon cable so it aligns with the centre line of the edge connector. Although pictured here with the back fitted to the IDC connector, I would suggest leaving this off for now in case the ribbon cable needs to be adjusted or even replaced later.
 
 ![Edge mount](https://github.com/ms2gg/doc/raw/master/images/05_edge_mount.jpg)
 
@@ -63,7 +63,9 @@ Check everything is in place and fold the ribbon cable down flat. The cartridge 
 
 ![Cable alignment](https://github.com/ms2gg/doc/raw/master/images/12_cable_alignment.jpg)
 
-For the following steps it will be easier to disassemble the case for better access. Using the mark from the previous step, mark another line about 6mm (1/4") towards the end of the ribbon cable.
+For the following steps it will be easier to disassemble the case for better access. Using the mark from the previous step, mark another line about 6mm (1/4") towards the end of the ribbon cable and trim the cable to this line.
+
+Now we need to strip all the wires at this end of the ribbon cable. This can be a bit fiddly, but one of the following options may work for you. It's a good idea to practise on the scrap piece you just cut off first! Mistakes he
 
 ![Cable marking](https://github.com/ms2gg/doc/raw/master/images/13_cable_marking.jpg)
 ![Cable scoring](https://github.com/ms2gg/doc/raw/master/images/14_cable_scoring.jpg)
