@@ -2,7 +2,7 @@
 
 Clear a work space and ensure you have all items on the [bill of materials](https://github.com/ms2gg/doc/wiki/Bill-of-Materials) at hand.
 
-# Dry fit the case parts.
+# Dry Fit the Case Parts.
 
 This will not only uncover any areas that may need tweaking but will also let you familiarise yourself with the parts and how they fit together. The various parts are referred to as marked on the diagram below. Note the orientation of the *edge connector mount* (large feet down) and the bevels on the *cable cover*, *base* and *spacer* parts.
 
@@ -56,6 +56,7 @@ To push the edge connector all the way down, you may need to help the cable cove
 ![Cable cover fitted](https://github.com/ms2gg/doc/raw/master/images/10_cable_cover_fitted.jpg)
 
 The front can now be fitted to the base. The open end should clip into place. The other end is secured by two screws in the indicated holes.
+Now is also a good time to check the fit of a Master System cartridge in the slot. It should slide in with little or no resistance but locate firmly into the edge connector. If too tight, try filing some material from the four "rails" inside the base and front parts.
 
 ![Rear screws](https://github.com/ms2gg/doc/raw/master/images/11_rear_screws.jpg)
 
