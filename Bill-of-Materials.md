@@ -26,6 +26,9 @@ Whichever edge connector you use, it must of course be securely mounted to the c
 * Soldering flux (optional)
 * Isopropyl Alcohol or similar, for cleaning off flux
 * Scalpel/Xacto knife or similar
+* Fine pair of tweezers
+* Fine-tipped permanent marker(s) for marking cable
+* Straight edge/ruler
 * Medium-sized cross-head screwdriver for case screws
 * Medium-sized slotted screwdriver for edge connector mounting screws
 * M4 thread tap (not completely essential but makes fitting the thumb screw easier)
