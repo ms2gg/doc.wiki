@@ -102,6 +102,6 @@ However you got to this stage, you'll want to tin those wires to keep the strand
 
 ![Cable tinning](https://github.com/ms2gg/doc/raw/master/images/18_cable_tinning.jpg)
 
-When done, straighten out the conductors. The ribbon cable may have stretched out of shape a little, so trim and adjust as necessary.
+When done, straighten out the conductors. The ribbon cable may have stretched out of shape a little, so trim and adjust as necessary. Ensure there are no shorts between adjacent wires.
 
 ![Cable tinned](https://github.com/ms2gg/doc/raw/master/images/19_cable_tinned.jpg)
