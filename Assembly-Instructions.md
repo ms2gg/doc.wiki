@@ -31,3 +31,22 @@ Ribbon cables are usually just crimped into IDC connectors but because we're not
 Note that the Master System connector does not follow the same numbering system as most edge connectors! When looking into the slot of the connector, Master System pin 1 is on the *top* right whilst on most edge connectors pin 1 is *bottom* right. On the rear of the IDC connector (where the wires are connected) the order is reversed left-to-right. This is why the pin numbers marked on the PCB are in what may look like a strange order - to allow simple connection to the IDC connector.
 
 ![Edge connector wiring](https://github.com/ms2gg/doc/raw/master/images/04_edge_wiring.jpg)
+
+
+
+
+
+![Edge mount](https://github.com/ms2gg/doc/raw/master/images/05_edge_mount.jpg)
+![Spacer](https://github.com/ms2gg/doc/raw/master/images/06_spacer.jpg)
+![Spacer fitted](https://github.com/ms2gg/doc/raw/master/images/07_spacer_fitted.jpg)
+![Cable cover](https://github.com/ms2gg/doc/raw/master/images/08_cable_cover.jpg)
+![Cable cover fitting](https://github.com/ms2gg/doc/raw/master/images/09_cable_cover_fitting.jpg)
+![Cable cover fitted](https://github.com/ms2gg/doc/raw/master/images/10_cable_cover_fitted.jpg)
+![Rear screws](https://github.com/ms2gg/doc/raw/master/images/11_rear_screws.jpg)
+![Cable alignment](https://github.com/ms2gg/doc/raw/master/images/12_cable_alignment.jpg)
+![Cable marking](https://github.com/ms2gg/doc/raw/master/images/13_cable_marking.jpg)
+![Cable scoring](https://github.com/ms2gg/doc/raw/master/images/14_cable_scoring.jpg)
+![Cable stripping](https://github.com/ms2gg/doc/raw/master/images/15_cable_stripping.jpg)
+![Cable melting](https://github.com/ms2gg/doc/raw/master/images/16_cable_melting.jpg)
+![Cable stripping](https://github.com/ms2gg/doc/raw/master/images/17_cable_stripping.jpg)
+![Cable tinning](https://github.com/ms2gg/doc/raw/master/images/18_cable_tinning.jpg)
