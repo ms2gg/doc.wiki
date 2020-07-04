@@ -25,6 +25,7 @@ Whichever edge connector you use, it must of course be securely mounted to the c
 * Solder
 * Soldering flux (optional)
 * Isopropyl Alcohol or similar, for cleaning off flux
+* Multimeter or continuity tester
 * Scalpel/Xacto knife or similar
 * Small pair of side cutters
 * Fine pair of tweezers
