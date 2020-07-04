@@ -32,18 +32,39 @@ Note that the Master System connector does not follow the same numbering system 
 
 ![Edge connector wiring](https://github.com/ms2gg/doc/raw/master/images/04_edge_wiring.jpg)
 
-
-
-
+Clip the back onto the IDC connector. As strain relief isn't really required, not using this makes for a shorter cable. The edge connector can now be fitted to its mount using the M3 screws, nuts and washers as necessary. Fold over the ribbon cable so it aligns with the centre line of the edge connector.
 
 ![Edge mount](https://github.com/ms2gg/doc/raw/master/images/05_edge_mount.jpg)
+
+# Prepare the Ribbon Cable
+
+Fit the spacer into the base. The long edge is beveled on both pieces, so they should clip together when fitted correctly. Check around all edges for a flush fit and no gaps.
+
 ![Spacer](https://github.com/ms2gg/doc/raw/master/images/06_spacer.jpg)
 ![Spacer fitted](https://github.com/ms2gg/doc/raw/master/images/07_spacer_fitted.jpg)
+
+The ribbon cable is likely to push up slightly on the cable cover, which is pretty thin. It can help to slightly bend the cable cover downwards (the bevel on the sort edge facing up) at the rear. Applying some gentle heat will help but be careful not to melt the part.
+
 ![Cable cover](https://github.com/ms2gg/doc/raw/master/images/08_cable_cover.jpg)
+
+The bevel on the short edge of the cable cover should fit into the groove on the base. The tabs at the other end are held down by the edge connector mount.
+
 ![Cable cover fitting](https://github.com/ms2gg/doc/raw/master/images/09_cable_cover_fitting.jpg)
+
+To push the edge connector all the way down, you may need to help the cable cover down with something flat like a screwdriver.
+
 ![Cable cover fitted](https://github.com/ms2gg/doc/raw/master/images/10_cable_cover_fitted.jpg)
+
+The front can now be fitted to the base. The open end should clip into place. The other end is secured by two screws in the indicated holes.
+
 ![Rear screws](https://github.com/ms2gg/doc/raw/master/images/11_rear_screws.jpg)
+
+Check everything is in place and fold the ribbon cable down flat. The cartridge back has a slightly raised line indicating where the ribbon cable will eventually be attached to the PCB. Lining the cartridge back up with the open end of the base, use this line to mark the ribbon cable.
+
 ![Cable alignment](https://github.com/ms2gg/doc/raw/master/images/12_cable_alignment.jpg)
+
+For the following steps it will be easier to disassemble the case for better access. Using the mark from the previous step, mark another line about 6mm (1/4") towards the end of the ribbon cable.
+
 ![Cable marking](https://github.com/ms2gg/doc/raw/master/images/13_cable_marking.jpg)
 ![Cable scoring](https://github.com/ms2gg/doc/raw/master/images/14_cable_scoring.jpg)
 ![Cable stripping](https://github.com/ms2gg/doc/raw/master/images/15_cable_stripping.jpg)
