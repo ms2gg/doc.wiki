@@ -38,7 +38,7 @@ The edge connector can now be fitted to its mount using the M3 screws, nuts and 
 
 # Prepare the Ribbon Cable
 
-Fit the spacer into the base. The long edge is beveled on both pieces, so they should clip together when fitted correctly. Check around all edges for a flush fit and no gaps.
+Fit the spacer into the base. The long edge is beveled on both pieces, so they should clip together when fitted correctly. **Do not glue these pieces together** as they will need to be separated later. Check around all edges for a flush fit and no gaps.
 
 ![Spacer](https://github.com/ms2gg/doc/raw/master/images/06_spacer.jpg)
 ![Spacer fitted](https://github.com/ms2gg/doc/raw/master/images/07_spacer_fitted.jpg)
