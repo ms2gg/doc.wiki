@@ -94,7 +94,7 @@ Now pull off the insulation. It helps to split the insulation into chunks of jus
 ![Cable stripping](https://github.com/ms2gg/doc/raw/master/images/17_cable_stripping.jpg)
 
 
-## Soldering the Ribbon Cable
+# Soldering the Ribbon Cable
 
 However you got to this stage, you'll want to tin those wires to keep the strands together. By bending the ribbon cable along its length, you can isolate each conductor, making room to twist the strands together.
 
