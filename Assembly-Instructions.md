@@ -59,17 +59,26 @@ The front can now be fitted to the base. The open end should clip into place. Th
 
 ![Rear screws](https://github.com/ms2gg/doc/raw/master/images/11_rear_screws.jpg)
 
-Check everything is in place and fold the ribbon cable down flat. The cartridge back has a slightly raised line indicating where the ribbon cable will eventually be attached to the PCB. Lining the cartridge back up with the open end of the base, use this line to mark the ribbon cable.
+Check everything is in place and fold the ribbon cable down flat. The cartridge back has a slightly raised line indicating where the ribbon cable will eventually be attached to the PCB. Line the cartridge back up with the open end of the base and, using this line as a guide, mark the ribbon cable.
 
 ![Cable alignment](https://github.com/ms2gg/doc/raw/master/images/12_cable_alignment.jpg)
 
-For the following steps it will be easier to disassemble the case for better access. Using the mark from the previous step, mark another line about 6mm (1/4") towards the end of the ribbon cable and trim the cable to this line.
-
-Now we need to strip all the wires at this end of the ribbon cable. This can be a bit fiddly, but one of the following options may work for you. It's a good idea to practise on the scrap piece you just cut off first! Mistakes he
+For the following steps it will be easier to disassemble the case for better access. Using the mark from the previous step, extend a line across the cable, ensure this is square to the edge. We're going to cut the cable at this point, so be slightly generous - you can always trim back slightly if it turns out to be too long. Don't be too generous though, as there's no space for big folds of cable.
 
 ![Cable marking](https://github.com/ms2gg/doc/raw/master/images/13_cable_marking.jpg)
+
+Trim the cable to this line, then mark another line about 6mm (1/4") from the trimmed edge.
+
+Now we need to strip all the wires at this end of the ribbon cable. This can be a bit fiddly, but one of the following options may work for you. It's a good idea to practise on the scrap piece you just cut off first! Mistakes here may mean having to make a new cable and re-fit the edge connector.
+
+## Option 1: Scoring and Stripping
+
+Using an Xacto knife, **very lightly** 
+
 ![Cable scoring](https://github.com/ms2gg/doc/raw/master/images/14_cable_scoring.jpg)
 ![Cable stripping](https://github.com/ms2gg/doc/raw/master/images/15_cable_stripping.jpg)
+
+
 ![Cable melting](https://github.com/ms2gg/doc/raw/master/images/16_cable_melting.jpg)
 ![Cable stripping](https://github.com/ms2gg/doc/raw/master/images/17_cable_stripping.jpg)
 ![Cable tinning](https://github.com/ms2gg/doc/raw/master/images/18_cable_tinning.jpg)
