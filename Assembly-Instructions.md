@@ -57,9 +57,9 @@ To push the edge connector all the way down, you may need to help the cable cove
 
 The front can now be fitted to the base. The open end should clip into place. If the clips are too tight, try slightly filing down the tabs on the front part. If too loose, fitting the screws will likely be sufficient to hold everything in place. These screws can now be fitted in the indicated holes. If still too loose, you may like to add a dab of glue but **don't do this yet** as you will need to disassemble these parts later.
 
-Now is also a good time to check the fit of a Master System cartridge in the slot. It should slide in with little or no resistance but locate firmly into the edge connector. If too tight, try filing some material from the four "rails" inside the base and front parts.
-
 ![Rear screws](https://github.com/ms2gg/doc/raw/master/images/11_rear_screws.jpg)
+
+Now is a good time to check the fit of a Master System cartridge in the slot. It should slide in with little or no resistance but locate firmly into the edge connector. If too tight, try filing some material from the four "rails" inside the base and front parts.
 
 Check everything is in place and fold the ribbon cable down flat. The cartridge back has a slightly raised line indicating where the ribbon cable will eventually be attached to the PCB. Line the cartridge back up with the open end of the base and, using this line as a guide, mark the ribbon cable.
 
