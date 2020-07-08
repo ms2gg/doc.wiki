@@ -2,7 +2,7 @@
 
 Clear a work space and ensure you have all items on the [bill of materials](https://github.com/ms2gg/doc/wiki/Bill-of-Materials) at hand.
 
-# Dry Fit the Case Parts.
+# Test Fit the Case Parts.
 
 This will not only uncover any areas that may need tweaking but will also let you familiarise yourself with the parts and how they fit together. The various parts are referred to as marked on the diagram below. Note the orientation of the *edge connector mount* (large feet down) and the bevels on the *cable cover*, *base* and *spacer* parts.
 
