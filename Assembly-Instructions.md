@@ -80,3 +80,29 @@ Tin all of the "SMS Pin" contacts on the PCB. You might like to add some flux.
 Checking the order carefully, solder each of the ribbon cable wires to the contacts.
 
 ![Cable marking](https://github.com/ms2gg/doc/raw/master/images/15_cable_soldered.jpg)
+
+Use a multimeter or continuity tester to verify all connections have been made correctly.
+
+# Final Assembly
+
+Refit the front, base, edge connector, etc. as before, this time threading the pcb through the base and spacer. Back the screws off to let them find the existing thread before tightening.
+
+![Fitting PCB](https://github.com/ms2gg/doc/raw/master/images/16_fit_pcb.jpg)
+
+Fit the cartridge front over the PCB. This part doesn't clip onto the spacer but line it up roughly.
+
+![Cartridge front](https://github.com/ms2gg/doc/raw/master/images/17_cart_front.jpg)
+
+Fit the cartridge back. The PCB should fit snugly onto the mounting stub.
+
+![Cartridge back](https://github.com/ms2gg/doc/raw/master/images/18_cart_back.jpg)
+
+Holding all parts together, fit the remaining screws through the base and into the cartridge back.
+
+![](https://github.com/ms2gg/doc/raw/master/images/19_front_screws.jpg)
+
+Fit the thumb screw through the hole at the end of the base. Cut the thread with a tap first for best results.
+
+![](https://github.com/ms2gg/doc/raw/master/images/20_thumb_screw.jpg)
+
+That's it! Go Play some Master System games!
