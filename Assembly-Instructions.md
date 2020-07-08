@@ -65,43 +65,18 @@ Check everything is in place and fold the ribbon cable down flat. The cartridge 
 
 ![Cable alignment](https://github.com/ms2gg/doc/raw/master/images/12_cable_alignment.jpg)
 
-For the following steps it will be easier to disassemble the case for better access. Using the mark from the previous step, extend a line across the cable, ensure this is square to the edge. We're going to cut the cable at this point, so be slightly generous - you can always trim back slightly if it turns out to be too long. Don't be too generous though, as there's no space for big folds of cable.
+For the following steps it will be easier to disassemble the case for better access. Using the mark from the previous step, extend a line across the cable, ensure this is square to the edge. We're going to cut the cable at this point, so be slightly generous - you can always trim back slightly if it turns out to be too long. Leave an allowance of 2-3mm (1/8").
 
 ![Cable marking](https://github.com/ms2gg/doc/raw/master/images/13_cable_marking.jpg)
 
-Trim the cable to this line, then mark another line about 6mm (1/4") from the trimmed edge. Now we need to strip all the wires at this end of the ribbon cable up to this line. This can be a bit fiddly, but one of the following options may work for you. It's a good idea to practise on the scrap piece you just cut off first! Mistakes here may mean having to make a new cable and re-fit the edge connector.
+Trim the cable to this line, then mark another line about 6mm (1/4") from the trimmed edge. Strip all the wires at this end of the ribbon cable up to this line, twist the strands together and tin them.
 
-## Option 1: Splitting
+# Solder the Ribbon Cable
 
-The safest option is simply to separate the individual wires, allowing space for each to be stripped separately. This is however not the neatest option and handling the separate, relatively long wires can make it tricky to solder them to the PCB later.
+Tin all of the "SMS Pin" contacts on the PCB. You might like to add some flux.
 
-## Option 2: Scoring
+![Cable marking](https://github.com/ms2gg/doc/raw/master/images/14_flux_and_tin.jpg)
 
-This gives the neatest result but also carries the highest risk of failure. Using an Xacto knife, **very lightly** score along the line a few times and fold back the cable. The conductors should just be visible between the insulation. Do this on both sides.
+Checking the order carefully, solder each of the ribbon cable wires to the contacts.
 
-![Cable scoring](https://github.com/ms2gg/doc/raw/master/images/14_cable_scoring.jpg)
-
-Now gently tease off the insulation. It's OK to lose the odd strand of wire but if more come away you will need to start over or try another technique.
-
-![Cable stripping](https://github.com/ms2gg/doc/raw/master/images/15_cable_stripping.jpg)
-
-## Option 3: Melting
-
-This option is not as neat as scoring but does keep the individual wires together. I would not usually recommend stripping wires like this but it is a gentler on the conductors than the scoring method. Run the tip of your soldering iron down the lines on both sides. Be sure to clean the tip well when done.
-
-![Cable melting](https://github.com/ms2gg/doc/raw/master/images/16_cable_melting.jpg)
-
-Now pull off the insulation. It helps to split the insulation into chunks of just a few wires at a time.
-
-![Cable stripping](https://github.com/ms2gg/doc/raw/master/images/17_cable_stripping.jpg)
-
-
-# Soldering the Ribbon Cable
-
-However you got to this stage, you'll want to tin those wires to keep the strands together. By bending the ribbon cable along its length, you can isolate each conductor, making room to twist the strands together.
-
-![Cable tinning](https://github.com/ms2gg/doc/raw/master/images/18_cable_tinning.jpg)
-
-When done, straighten out the conductors. The ribbon cable may have stretched out of shape a little, so trim and adjust as necessary. Ensure there are no shorts between adjacent wires.
-
-![Cable tinned](https://github.com/ms2gg/doc/raw/master/images/19_cable_tinned.jpg)
+![Cable marking](https://github.com/ms2gg/doc/raw/master/images/15_cable_soldered.jpg)
