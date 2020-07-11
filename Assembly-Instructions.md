@@ -24,7 +24,7 @@ To make the cable flexible side-to-side, use a scalpel/Xacto knife to split the 
 
 ![Cable separation](https://github.com/ms2gg/doc/raw/master/images/03_cable_separation.jpg)
 
-Ribbon cables are usually just crimped into IDC connectors but because we're not using all the positions it can be easier to push them on manually. Used a small, blunt edged implement like a flat screwdriver to push the wires into the teeth as shown. You may still need to crimp the connector up in a vice to get the rear shell on.
+Ribbon cables are usually just crimped into IDC connectors but because we're not using all the positions it can be easier to push them on manually. Use a small, blunt edged implement like a flat screwdriver to push the wires into the teeth as shown.
 
 ![Edge connector pinout](https://github.com/ms2gg/doc/raw/master/images/edge_pinout.png)
 
@@ -51,7 +51,7 @@ The bevel on the short edge of the cable cover should fit into the groove on the
 
 ![Cable cover fitting](https://github.com/ms2gg/doc/raw/master/images/09_cable_cover_fitting.jpg)
 
-To push the edge connector all the way down, you may need to help the cable cover down with something flat like a screwdriver.
+To push the edge connector all the way down, you may need to help the cable cover into position with something flat like a screwdriver.
 
 ![Cable cover fitted](https://github.com/ms2gg/doc/raw/master/images/10_cable_cover_fitted.jpg)
 
@@ -73,7 +73,7 @@ Trim the cable to this line, then mark another line about 6mm (1/4") from the tr
 
 # Solder the Ribbon Cable
 
-Tin all of the "SMS Pin" contacts on the PCB. You might like to add some flux.
+Add a blob of solder to all of the "SMS Pin" contacts on the PCB. You might like to use some flux.
 
 ![Cable marking](https://github.com/ms2gg/doc/raw/master/images/14_flux_and_tin.jpg)
 
@@ -85,7 +85,7 @@ Use a multimeter or continuity tester to verify all connections have been made c
 
 # Final Assembly
 
-Refit the front, base, edge connector, etc. as before, this time threading the pcb through the base and spacer. Back the screws off to let them find the existing thread before tightening.
+Fit the rear shell to the edge connector. You may need to crimp the connector up in a vice to get the this on. Refit the front, base, edge connector, etc. as before, this time threading the PCB through the base and spacer. Back the screws off to let them find the existing thread before tightening.
 
 ![Fitting PCB](https://github.com/ms2gg/doc/raw/master/images/16_fit_pcb.jpg)
 
@@ -93,7 +93,7 @@ Fit the cartridge front over the PCB. This part doesn't clip onto the spacer but
 
 ![Cartridge front](https://github.com/ms2gg/doc/raw/master/images/17_cart_front.jpg)
 
-Fit the cartridge back. The PCB should fit snugly onto the mounting stub.
+Fit the cartridge back. The PCB should fit snugly onto the mounting stub. Clip the cartridge front and back together.
 
 ![Cartridge back](https://github.com/ms2gg/doc/raw/master/images/18_cart_back.jpg)
 
@@ -105,4 +105,4 @@ Fit the thumb screw through the hole at the end of the base. Cut the thread with
 
 ![](https://github.com/ms2gg/doc/raw/master/images/20_thumb_screw.jpg)
 
-That's it! Go Play some Master System games!
+That's it! Go play some Master System games!
